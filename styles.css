@@ -1,0 +1,51 @@
+body {
+
+    background-color: #f7f8fc;
+  font-family: "Segoe UI", sans-serif;
+  color: #1f2937;
+  margin: 0;
+  padding: 0;
+}
+
+
+h1 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+p {
+  color: #555;
+  font-size: 16px;
+}
+
+/* NAVBAR spacing */
+.navbar a {
+    font-size: 18px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* CARD STYLE */
+.card {
+  border-radius: 10px;
+  transition: 0.3s;
+  
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+}
+
+/* CENTER content spacing */
+.container {
+  padding-bottom: 50px;
+}
+a {
+  text-decoration: none;
+  color: #2563eb;
+}
+
+a:hover {
+  text-decoration: underline;
+}
